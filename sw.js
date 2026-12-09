@@ -1,4 +1,4 @@
-const VERSION = "1796751219959";
+const VERSION = "1796785704975";
 const PreCache = [
   "/images/taichi.png",
   "/images/banner.webp",
